@@ -1,0 +1,6 @@
+{
+  "name": "Notify Me - Realtime Messages",
+  "description": "Ứng dụng tạo và thiết lập thông báo đẩy thời gian thực với nội dung tùy chọn, hỗ trợ hẹn giờ và âm thanh.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
